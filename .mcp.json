@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "markitdown": {
+      "type": "stdio",
+      "command": "uvx",
+      "args": [
+        "--prerelease=allow",
+        "markitdown-mcp@0.0.1a9"
+      ],
+      "env": {}
+    }
+  }
+}
